@@ -1,4 +1,6 @@
-wip work In progress =^_^=
+<p align="center">
+  <img src="https://cdn.discordapp.com/attachments/1434467392632918067/1581296858209460224/4cd9ce636c6d5f23688f0fda99cd81cf.gif?ex=6b1e98f6&is=6b1d4776&hm=affa611259aad14e3a9f86a90a2da536a3cc12e2af4d104046baa0998866be45&" width="900">
+</p>
 
 <!--
 **itrappedfan/Itrappedfan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
