@@ -20,3 +20,8 @@
   <img src="https://cdn.discordapp.com/attachments/1434467392632918067/1581298003313168566/6596a3f3b0004d8846a3ae8cd7e8abe9.jpg?ex=6b1e9a07&is=6b1d4887&hm=6c2efb4ee31ca27fcf4942ec4095a2109241fcdbff9d994d4a1c9457e1ea6bf2&" width="900">
 </p>
 </p>
+
+
+ Dni : Twixxel_lessgo Fans , Tr*mp lovers , R*cist , Homophobic and more idk  
+
+ 
