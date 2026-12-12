@@ -11,3 +11,12 @@
 <p align="center">
   <img src="https://cdn.discordapp.com/attachments/1434467392632918067/1569798881582125056/d5e40c810301043a12b36f238ae296e1.jpg?ex=6b1e4be2&is=6b1cfa62&hm=7ab13f1ed4defaa3556fc97ee9b74508828650b7fed300811340aece0f552424&" width="900">
 </p>
+
+
+<p align="center">
+  <img src="https://cdn.discordapp.com/attachments/1434467392632918067/1569798928734359663/0c87d0f19366ffea680e4da5d2225063.jpg?ex=6b1e4bee&is=6b1cfa6e&hm=2c7702ab1d58680a4e2ede85465ed889a58d7ba221904c78fe011d685a585f2b&" width="900">
+
+  <p align="center">
+  <img src="https://cdn.discordapp.com/attachments/1434467392632918067/1581298003313168566/6596a3f3b0004d8846a3ae8cd7e8abe9.jpg?ex=6b1e9a07&is=6b1d4887&hm=6c2efb4ee31ca27fcf4942ec4095a2109241fcdbff9d994d4a1c9457e1ea6bf2&" width="900">
+</p>
+</p>
