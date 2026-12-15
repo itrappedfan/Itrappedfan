@@ -5,3 +5,7 @@
  If I unfriended you means we don't get along or I just don't remember you I unfriend people that I don't remember talking to sorry sign my ata to add me back again no info needed more here I'll put more here 
 
 dni : twixxel_lessgo fans , tr*mp fans/lovers , r*cist , more idk 
+
+if you're gonna unfriend me for no reason idk dude I wont accept it back Sorry.
+
+ I will unfriend people who are in my dni's if you aren't I just don't like you sorry 
